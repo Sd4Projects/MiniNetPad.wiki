@@ -5,12 +5,27 @@ Building the board.
   I do reflow twice.
   
   First round. Apply paste for the higher pin density chips and problem items then place the chips and items, then reflow.
-      After reflow fix any solder bridges.
-      
+
+  After reflow fix any solder bridges.
+
+![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/MiniNetPad_Pics/03_first_reflow.jpg?raw=true "03_first_reflow")
+
   Second round. Apply paste for resistors, capacitors, leds, etc, then add parts and reflow again.
-    
-  It takes me about 4 hours to hand build a board. Take it slow and be carefull.
 
 Items not done with reflow, hand soldered after reflows.
 
   SWD Jack, PowerJack, 3V Select Switch, 16 and 20 pin jacks, RJ45 Jack, Buzzer, Buzzer Pot, Reset Switch, TFT Jack.
+
+  Board is built.
+
+![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/MiniNetPad_Pics/04_finished_board_build.jpg?raw=true "04_finished_board_build")
+
+  It takes me about 4 hours to hand build a board. Take it slow and be carefull.
+
+
+Config solder jumpers on bottom of board.
+
+![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/MiniNetPad_Pics/07_board_bottom_pads.jpg?raw=true "boardBottomjumpers")
+
+The board is now ready for firmware to be installed.
+
