@@ -29,3 +29,15 @@ Config solder jumpers on bottom of board.
 
 The board is now ready for firmware to be installed.
 
+Connect Atmel-ICE to board.
+
+![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/MiniNetPad_Pics/12_arduino_boot_burn_setup.jpg?raw=true "12_arduino_boot_burn_setup")
+
+Start Arduino IDE and setup board and Programmer choice. The Burn Bootloader.
+
+![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/MiniNetPad_Pics/13_arduino_firmware_burn_bootloader.jpg?raw=true "13_arduino_firmware_burn_bootloader")
+
+Output from burn operation.
+
+![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/MiniNetPad_Pics/14_arduino_firmware_burn_output.jpg?raw=true "14_arduino_firmware_burn_output")
+
