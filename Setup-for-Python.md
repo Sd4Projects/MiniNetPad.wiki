@@ -4,11 +4,15 @@ If you wish to run CircuitPython.
   
   I have only test circuit python blink program using the mu-editor, a lot more testing is needed.
 
-Config solder pads on bottom of MiniNetPad for Flash chip in CircuitPython mode.
+**Setup Steps**
+
+This build was done with bootloader-metro_m0-v3.3.0-adafruit.10.bin
+
+To setup for CircuitPython config solder pads on bottom of MiniNetPad for Flash chip in CircuitPython mode.
 
 ![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/circuitpython_notes/Flash_Config_Options.jpg?raw=true "Flash_Config_Options")
 
-Setup to burn python support, using AtmelStudio and Atmel-ICE unit.
+Setup to burn bootloader for python support, using AtmelStudio and Atmel-ICE unit.
 
 ![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/circuitpython_notes/circuitpython_bin1.png?raw=true "circuitpython_bin1")
 
