@@ -24,7 +24,7 @@ Once boot firmware program done, reboot MiniNetPad and METROBOOT disk ICON shoul
 
 ![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/circuitpython_notes/circuitpython_binonly_disk.png?raw=true "circuitpython_binonly_disk")
 
-Now to install CircuitPython, drop and drop version of CircuitPuthon you want onto METROBOOT.
+Now to install CircuitPython, drop and drop version of CircuitPuthon you want onto METROBOOT. I used adafruit-circuitpython-metro_m0_express-en_US-4.1.2.uf2 for this build.
 
 ![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/circuitpython_notes/circuitpython_burnuf2.png?raw=true "circuitpython_burnuf2")
 
