@@ -8,13 +8,13 @@ Building the board.
 
   After reflow fix any solder bridges.
 
+Board after first reflow.
+
 ![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/MiniNetPad_Pics/03_first_reflow.jpg?raw=true "03_first_reflow")
 
   Second round. Apply paste for resistors, capacitors, leds, etc, then add parts and reflow again.
 
-Items not done with reflow, hand soldered after reflows.
-
-  SWD Jack, PowerJack, 3V Select Switch, 16 and 20 pin jacks, RJ45 Jack, Buzzer, Buzzer Pot, Reset Switch, TFT Jack.
+Items not done with reflow are hand soldered after all reflows. SWD Jack, PowerJack, 3V Select Switch, 16 and 20 pin jacks, RJ45 Jack, Buzzer, Buzzer Pot, Reset Switch, TFT Jack.
 
   Board is built.
 
@@ -29,11 +29,11 @@ Config solder jumpers on bottom of board.
 
 The board is now ready for firmware to be installed.
 
-Connect Atmel-ICE to board.
+Connect Atmel-ICE to board. White USB cable supplies power to the board only. Atmel-ICE can not supply power to the board.
 
 ![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/MiniNetPad_Pics/12_arduino_boot_burn_setup.jpg?raw=true "12_arduino_boot_burn_setup")
 
-Start Arduino IDE and setup board and Programmer choice. The Burn Bootloader.
+Start Arduino IDE and setup board and Programmer choice. Then Burn Bootloader.
 
 ![alt text](https://github.com/Sd4Projects/MiniNetPad/blob/master/MiniNetPad_Pics/13_arduino_firmware_burn_bootloader.jpg?raw=true "13_arduino_firmware_burn_bootloader")
 
