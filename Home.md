@@ -1,4 +1,4 @@
-Site setup in progress
+### ## **Site setup in progress**
 
 Welcome to the MiniNetPad wiki!
 
